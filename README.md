@@ -28,5 +28,8 @@ An IoT-based Smart Refrigerator using ESP32 for real-time temperature and humidi
 ## Working
 The ESP32 reads temperature and humidity from the DHT11 sensor and displays the readings on a web dashboard. The cooling system can be controlled manually or automatically based on temperature.
 
-## Project Demo
-Video Link:https://youtu.be/-soYWQvIc4c?feature=shared
+## Project Demonstration Video 🎥
+
+Watch our Smart India Hackathon 2026 project demonstration:
+
+https://youtu.be/-soYWQvIc4c?feature=shared
